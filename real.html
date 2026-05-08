@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>منصة تقديم الطلبات</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding: 20px; }
+        .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 450px; border-top: 8px solid #1a73e8; }
+        label { display: block; margin: 10px 0 5px; font-weight: bold; font-size: 14px; }
+        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; margin-bottom: 10px; }
+        button { background: #1a73e8; color: white; border: none; padding: 15px; border-radius: 8px; width: 100%; cursor: pointer; font-size: 16px; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2 style="text-align: center;">منصة الخدمات الإلكترونية</h2>
+    
+    <form action="https://formspree.io/f/xvgeerze" method="POST">
+        
+        <label>الاسم الكامل:</label>
+        <input type="text" name="الاسم" required>
+
+        <label>العمر:</label>
+        <input type="number" name="العمر" required>
+
+        <label>المدينة والحي:</label>
+        <input type="text" name="الموقع" required>
+
+        <label>رقم جوال العميل:</label>
+        <input type="tel" name="جوال_العميل" required>
+
+        <label>رقم هاتف الأهل:</label>
+        <input type="tel" name="جوال_الأهل" required>
+
+        <label>الخدمة المطلوبة:</label>
+        <select name="الخدمة" required>
+            <option value="فك باند">فك باند (إنستا/سناب)</option>
+            <option value="حل واجبات">حل واجبات وبحوث</option>
+            <option value="تصميم">تصميم عروض بروجكتر</option>
+            <option value="ترجمة">ترجمة احترافية</option>
+            <option value="تنسيق ملفات">تنسيق وتحويل ملفات</option>
+            <option value="سوشيال ميديا">دعم زيادة تفاعل</option>
+            <option value="جداول">تنسيق جداول دراسة</option>
+            <option value="استشارة تقنية">استشارات تقنية</option>
+            <option value="حسابات">استرجاع حسابات</option>
+            <option value="أخرى">خدمة أخرى</option>
+        </select>
+
+        <label>التفاصيل الدقيقة:</label>
+        <textarea name="التفاصيل" rows="3"></textarea>
+
+        <button type="submit">إرسال الطلب الآن</button>
+    </form>
+</div>
+</body>
+</html>
